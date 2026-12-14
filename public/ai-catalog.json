@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "site_name": "Cavendish & Harley Medical Clinic Ltd [DEMO]",
+  "jurisdiction": "GB-ENG",
+  "language": "en-GB",
+  "demo_mode": true,
+  "base_url": "https://cavendishharley-demo.co.uk",
+  "resources": [
+    {
+      "path": "/",
+      "title": "Doctor-Led Aesthetic Medicine & Private Clinic Marylebone W1G [DEMO]",
+      "category": "landing",
+      "summary": "Overview of GMC-registered physician consultations, evidence-based aesthetic medicine, pre-visit triage selector, and booking request form."
+    },
+    {
+      "path": "/treatments",
+      "title": "Treatments & Clinical Consultations [DEMO]",
+      "category": "services",
+      "summary": "Clinical protocols for consultant medical dermatology, conservative aesthetic medicine, private GP preventive screening, and medical laser care."
+    },
+    {
+      "path": "/team",
+      "title": "GMC-Registered Doctors & Clinical Team [DEMO]",
+      "category": "team",
+      "summary": "Fictional [DEMO] consultant doctors, NMC nurse prescriber, and governance lead with GMC registration structure and anti-stock-photo PhotoSlots."
+    },
+    {
+      "path": "/fees",
+      "title": "Fees, UK VAT & Private Health Insurance Guide [DEMO]",
+      "category": "pricing",
+      "summary": "Indicative [DEMO] consultation fee table separating HMRC VAT-exempt medical care from 20% UK VAT cosmetic procedures, plus Bupa/AXA/Vitality/Aviva guidance."
+    },
+    {
+      "path": "/patient-journey",
+      "title": "Patient Journey & Pre-Visit Preparation [DEMO]",
+      "category": "process",
+      "summary": "Appointment timeline, pre-visit checklist, post-procedure clinical access, and Marylebone clinic PhotoSlots."
+    },
+    {
+      "path": "/contact",
+      "title": "Book Consultation & London W1G Reception [DEMO]",
+      "category": "contact",
+      "summary": "Online consultation booking form with UK GDPR Art. 9 privacy notice, London W1G reception details, and 2-click privacy map shield."
+    },
+    {
+      "path": "/company-information",
+      "title": "Company Information & Statutory Terms (England & Wales)",
+      "category": "legal",
+      "summary": "Companies Act 2006 disclosures, GMC/CQC governance, Consumer Rights Act 2015, and Consumer Contracts Regulations 2013."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy & Health Data Policy (UK GDPR, DPA 2018 & PECR)",
+      "category": "legal",
+      "summary": "Art. 6 and Art. 9 UK GDPR health data processing, PECR 2003 cookies, ICO supervisory authority, and quarterly /team audit obligation."
+    },
+    {
+      "path": "/accessibility",
+      "title": "Accessibility Statement (WCAG 2.2 AA & Equality Act 2010)",
+      "category": "legal",
+      "summary": "WCAG 2.2 Level AA, EN 301 549 v3.2.1, UK Equality Act 2010 conformance, and EASS/EHRC details."
+    }
+  ]
+}
